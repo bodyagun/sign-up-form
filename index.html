@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-up form</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <img src="image.jpg" id="bg">
+    <div class="container">
+        <div class="right">
+                <header>
+                    <p id="note"><strong>Note</strong><br>
+                        This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.<br>
+                        Sign up now to get started.
+                    </p>
+                </header>
+<form action="submit" method="POST">
+    <fieldset>
+        <legend>Register</legend>
+
+            <div class="input">
+                <label for="firstname">first name<span>*</span></label>
+                <input type="text" id="firstname" name="firstname" required>
+            </div>
+            <div class="input">
+                <label for="lastname">last name</label>
+                <input type="text" id="lastname" name="lastname">
+            </div>
+            <div class="input">
+                <label for="email">e-mail<span>*</span></label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="input">
+                <label for="phone">phone number</label>
+                <input type="tel" id="phone" name="phone" pattern="\+?[0-9\s\-\(\)]{7,15}">
+            </div>
+            <div class="input">
+                <label for="password">password<span>*</span></label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <div class="input">
+                <label for="confpassword">confirm password<span>*</span></label>
+                <input type="password" id="confpassword" name="confpassword" required>
+            </div>
+
+            <div class="bottom">
+                <button>Create account</button>
+                <p>Already have an account? <a href="#">Log in</a></p>
+            </div>
+    </fieldset>
+            </div>
+    </div>
+<footer>Comparison is the thief of joy.<br>
+<span id="copyright">bodyagun © 2026 All rights reserved.</span></footer>
+</form>
+</body>
+</html>
