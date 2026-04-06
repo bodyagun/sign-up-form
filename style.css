@@ -145,11 +145,6 @@ form {
   background: var(--bg-dark);
   padding: 1vh;
   border-radius: 50px;
-      transition: scale 0.2s ease;
-}
-
-form:hover {
-    scale: 1.02;
 }
 
 a {
