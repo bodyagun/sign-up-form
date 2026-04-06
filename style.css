@@ -41,7 +41,8 @@ input {
     border-radius: 50px;
     padding: 10px;
     border: 1px solid white;
-    color: black;
+    color: white;
+    background: transparent;
 }
 
 input:focus {
